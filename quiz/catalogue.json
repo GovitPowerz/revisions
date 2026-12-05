@@ -1,6 +1,20 @@
 {
   "matieres": [
     {
+      "id": "espagnol",
+      "titre": "Espagnol",
+      "themes": [
+        {
+          "id": "preterito-indefinido",
+          "titre": "Le pretérito indefinido",
+          "niveau": "Terminale",
+          "description": "Verbes réguliers en -ar, -er et -ir, verbes à radical irrégulier, à changement vocalique et à radical en -j-, ser, ir, dar et ver. Une nouvelle série de questions tirée au hasard à chaque partie.",
+          "questions": 20,
+          "fichier": "quiz/espagnol/preterito-indefinido.json"
+        }
+      ]
+    },
+    {
       "id": "maths",
       "titre": "Maths",
       "themes": [

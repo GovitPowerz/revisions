@@ -1,6 +1,6 @@
 # Révisions
 
-Quiz de révision en maths, en physique-chimie et en SVT, avec la correction expliquée après chaque question.
+Quiz de révision en espagnol, en maths, en physique-chimie et en SVT, avec la correction expliquée après chaque question.
 
 Le site est statique : il n'y a rien à compiler. GitHub Pages sert directement les fichiers de la branche `main`.
 
@@ -60,6 +60,18 @@ Règles à respecter :
 - `id` ne contient que des minuscules, des chiffres et des tirets : il sert d'adresse.
 - `categorie` et `indice` sont facultatifs. Avec au moins deux catégories, le résultat final détaille le score par catégorie.
 - Les textes des questions, réponses, indices et explications acceptent du HTML simple, par exemple `H<sub>2</sub>O` ou `10<sup>−3</sup>`.
+
+### Quiz tiré au hasard
+
+Un quiz peut contenir une grande réserve de questions dont chaque partie ne pose qu'un petit nombre, tiré au hasard. Il suffit d'ajouter `tirage` au fichier du quiz, avec le nombre de questions à tirer dans chaque catégorie :
+
+```json
+"tirage": { "Verbes réguliers": 4, "Radical irrégulier": 5 },
+```
+
+Chaque question peut aussi avoir un `groupe` (par exemple le verbe concerné) : une partie ne pose jamais deux questions du même groupe tant qu'il en reste d'autres dans la catégorie. Les questions tirées sont mélangées, et « Nouvelle série » refait un tirage. Dans le catalogue, `questions` vaut alors le total de `tirage`.
+
+Le quiz `quiz/espagnol/preterito-indefinido.json` est produit par le script Python du même nom : modifier le script, puis le relancer.
 
 Pour ajouter une matière, ajouter une entrée dans `matieres` avec un `id`, un `titre` et une liste `themes`.
 
