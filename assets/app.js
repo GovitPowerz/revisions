@@ -60,6 +60,32 @@
   }
 
   /**
+   * Pick the questions of one run, as indices into `questions`.
+   * Without `tirage`, every question in file order. With `tirage` ({category: count}),
+   * that many random questions of each category, one per `groupe` before any repeat,
+   * then shuffled.
+   * @param {Array<object>} questions Questions of the quiz file.
+   * @param {Object<string, number>|undefined} tirage Questions to draw per category.
+   * @returns {number[]} Question indices.
+   */
+  function drawRun(questions, tirage) {
+    if (!tirage) return questions.map((_, i) => i);
+    const run = [];
+    Object.keys(tirage).forEach(cat => {
+      const seen = {};
+      const ranked = shuffle(questions.map((_, i) => i).filter(i => questions[i].categorie === cat))
+        .map(i => {
+          const g = questions[i].groupe || 'q' + i;
+          seen[g] = (seen[g] || 0) + 1;
+          return { i, rank: seen[g] };
+        });
+      ranked.sort((a, b) => a.rank - b.rank);
+      ranked.slice(0, tirage[cat]).forEach(x => run.push(x.i));
+    });
+    return shuffle(run);
+  }
+
+  /**
    * Read the best score stored in this browser for a quiz.
    * @param {string} key Quiz key, "<subject>/<topic>".
    * @returns {{score: number, total: number}|null} Best score, if any.
@@ -223,6 +249,9 @@
     const questions = quiz.questions;
     const key = `${matiere.id}/${theme.id}`;
     const subjectHref = `#/${matiere.id}`;
+    const runLength = quiz.tirage
+      ? Object.values(quiz.tirage).reduce((a, b) => a + b, 0)
+      : questions.length;
 
     let order = [];     // indices of the questions in the current run
     let pos = 0;        // position in `order`
@@ -234,7 +263,9 @@
     app.innerHTML = `
       <div class="intro">
         <h1 tabindex="-1">${esc(quiz.titre || theme.titre)}</h1>
-        <p class="sub">${quiz.niveau ? esc(quiz.niveau) + '. ' : ''}${questions.length} questions, une seule bonne réponse à chaque fois.</p>
+        <p class="sub">${quiz.niveau ? esc(quiz.niveau) + '. ' : ''}${quiz.tirage
+          ? `${runLength} questions tirées au hasard parmi ${questions.length}`
+          : `${runLength} questions`}, une seule bonne réponse à chaque fois.</p>
       </div>
       <ol class="pips" id="pips" aria-label="Avancement du quiz"></ol>
       <div id="stage"></div>`;
@@ -381,9 +412,9 @@
       else if (ratio >= 0.5) comment = 'Les bases sont là. Relis les corrections ci-dessous, puis refais ces questions.';
       else comment = 'Ce chapitre demande encore du travail. Relis les corrections ci-dessous, puis recommence.';
 
-      // Score per category, in order of first appearance
+      // Score per category, in file order so a shuffled run keeps a stable split
       const categories = [];
-      order.forEach(qi => {
+      order.slice().sort((a, b) => a - b).forEach(qi => {
         const c = questions[qi].categorie;
         if (c && !categories.includes(c)) categories.push(c);
       });
@@ -406,7 +437,9 @@
           }).join('')}
         </section>` : '';
 
-      const all = questions.length;
+      const restartLabel = quiz.tirage
+        ? `Nouvelle série de ${runLength} questions`
+        : `Recommencer les ${runLength} questions`;
       stage.innerHTML = `
         <article class="card">
           <h2 id="resultTitle" tabindex="-1">Ton résultat</h2>
@@ -415,7 +448,7 @@
           ${split ? `<ul class="split">${split}</ul>` : ''}
           <div class="actions">
             ${missed.length ? `<button type="button" class="primary" id="retryBtn">Refaire ${missed.length === 1 ? 'la question manquée' : `les ${missed.length} questions manquées`}</button>` : ''}
-            <button type="button" class="${missed.length ? 'secondary' : 'primary'}" id="restartBtn">Recommencer les ${all} questions</button>
+            <button type="button" class="${missed.length ? 'secondary' : 'primary'}" id="restartBtn">${restartLabel}</button>
             <a class="secondary" href="${esc(subjectHref)}">Choisir un autre thème</a>
           </div>
           ${review}
@@ -429,14 +462,14 @@
         });
       }
       document.getElementById('restartBtn').addEventListener('click', () => {
-        start(questions.map((_, i) => i), true);
+        start(drawRun(questions, quiz.tirage), true);
         document.getElementById('prompt').focus();
       });
       document.getElementById('resultTitle').focus();
       window.scrollTo(0, 0);
     }
 
-    start(questions.map((_, i) => i), true);
+    start(drawRun(questions, quiz.tirage), true);
     finishView(quiz.titre || theme.titre);
   }
 
