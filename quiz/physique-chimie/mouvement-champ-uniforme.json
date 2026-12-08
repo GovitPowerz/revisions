@@ -22,7 +22,7 @@
         "Celle de la bille de liège est plus grande, car elle est plus légère",
         "Elles sont nulles : en chute libre, la vitesse reste constante"
       ],
-      "explication": "La deuxième loi de Newton s'écrit m·a = m·g : la masse se simplifie et le vecteur accélération est égal au champ de pesanteur, quelle que soit la bille. La bille d'acier a un poids plus grand, mais aussi une inertie plus grande, exactement dans la même proportion. Le mouvement est uniformément accéléré : la vitesse augmente, elle n'est pas constante.",
+      "explication": "Sur un axe vertical orienté vers le bas, la deuxième loi de Newton donne m·a<sub>y</sub> = m·g : la masse se simplifie et le vecteur accélération est égal au champ de pesanteur, quelle que soit la bille. La bille d'acier a un poids plus grand, mais aussi une inertie plus grande, exactement dans la même proportion. Le mouvement est uniformément accéléré : la vitesse augmente, elle n'est pas constante.",
       "indice": "Écris la deuxième loi de Newton et regarde ce que devient la masse."
     },
     {
@@ -114,7 +114,7 @@
         "Il se déplace parallèlement aux armatures, sans les toucher",
         "Il reste immobile, car sa masse est beaucoup trop faible"
       ],
-      "explication": "Le champ électrique est perpendiculaire aux armatures et orienté de l'armature positive vers l'armature négative. La force électrique s'écrit F = q·E (relation entre vecteurs) : pour une charge négative, elle est de sens opposé au champ. L'électron part donc vers l'armature positive, ce qui est cohérent : des charges de signes opposés s'attirent. Une particule de charge positive irait dans le sens du champ."
+      "explication": "Le champ électrique est perpendiculaire aux armatures et orienté de l'armature positive vers l'armature négative. Le vecteur force électrique est égal à q fois le vecteur champ : pour une charge négative, il est de sens opposé au champ. L'électron part donc vers l'armature positive, ce qui est cohérent : des charges de signes opposés s'attirent. Une particule de charge positive irait dans le sens du champ."
     },
     {
       "categorie": "Champ électrique",
@@ -125,8 +125,8 @@
         "Elles ont la même valeur, car la force électrique a la même valeur",
         "Elles sont égales et de même sens, comme dans le champ de pesanteur"
       ],
-      "explication": "La deuxième loi de Newton donne m·a = q·E, donc a = (q / m)·E. Les deux forces ont la même valeur e·E, mais des sens opposés, et l'accélération est inversement proportionnelle à la masse : celle de l'électron est environ 1800 fois plus grande. C'est la grande différence avec la chute libre, où a = g pour tous les objets : ici, l'accélération dépend du rapport q / m.",
-      "indice": "Écris m·a = q·E et isole l'accélération."
+      "explication": "Sur un axe orienté dans le sens du champ, la deuxième loi de Newton donne m·a<sub>x</sub> = q·E, donc a<sub>x</sub> = (q / m)·E. Les deux forces ont la même valeur e·E, mais des sens opposés, et l'accélération est inversement proportionnelle à la masse : celle de l'électron est environ 1800 fois plus grande. C'est la grande différence avec la chute libre, où a = g pour tous les objets : ici, l'accélération dépend du rapport q / m.",
+      "indice": "Écris la deuxième loi de Newton sur un axe orienté dans le sens du champ : m·a<sub>x</sub> = q·E."
     },
     {
       "categorie": "Champ électrique",
@@ -144,9 +144,9 @@
       "question": "Quand on étudie le mouvement d'un électron ou d'un proton dans un condensateur plan, on néglige presque toujours son poids. Pourquoi ?",
       "reponses": [
         "Il est des milliards de fois plus faible que la force électrique",
-        "Il est exactement compensé par la force électrique",
-        "Une particule chargée n'est pas soumise à la pesanteur",
-        "Le champ de pesanteur est nul entre les armatures"
+        "Il est exactement compensé par la force électrique, de sens opposé",
+        "Une particule chargée n'est pas soumise à la pesanteur terrestre",
+        "Le champ de pesanteur est nul entre les armatures du condensateur"
       ],
       "explication": "Pour un proton dans un champ de 10<sup>4</sup> V·m<sup>−1</sup>, la force électrique vaut e·E ≈ 10<sup>−15</sup> N et le poids m·g ≈ 10<sup>−26</sup> N : le rapport des deux est de l'ordre de 10<sup>11</sup>. Le poids existe bien, mais son effet est indécelable. Cette hypothèse se justifie toujours par un calcul d'ordre de grandeur ; elle ne tient plus pour un objet beaucoup plus lourd, comme une gouttelette chargée."
     },
@@ -155,9 +155,9 @@
       "question": "Dans un accélérateur linéaire, une particule traverse une succession de condensateurs plans. Pourquoi inverse-t-on la polarité des armatures chaque fois que la particule passe d'un condensateur au suivant ?",
       "reponses": [
         "Pour que le champ soit toujours dans le sens qui accélère la particule",
-        "Pour ramener la particule vers l'entrée et la faire repasser",
-        "Pour que la vitesse de la particule reste constante",
-        "Pour éviter que les armatures ne se déchargent"
+        "Pour ramener la particule vers l'entrée et lui faire refaire le parcours",
+        "Pour que la vitesse de la particule reste constante d'un condensateur à l'autre",
+        "Pour éviter que les armatures ne se déchargent au passage de la particule"
       ],
       "explication": "Deux condensateurs voisins partagent une armature : sans inversion, le champ du deuxième serait de sens opposé à celui du premier et freinerait la particule. En inversant les charges au bon moment, la particule gagne la même énergie q·U à chaque traversée : après n condensateurs, elle a gagné n·q·U. On obtient ainsi de très grandes énergies avec des tensions modestes."
     },

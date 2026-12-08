@@ -277,8 +277,8 @@ def fig_dive():
     ax.text(3.1, -0.45, "eau", fontsize=8, color=BLUE_HEX, ha="right", va="center")
     ax.plot([1.6, 1.6], [0, 5.2], color=NAVY_HEX, lw=2.2)
     ax.plot([0.25, 1.6], [5.2, 5.2], color=NAVY_HEX, lw=2.2)
-    ax.plot([0], [5.45], "o", color=PINK_HEX, ms=5)
-    ax.text(0.3, 5.75, "G", fontsize=8.5, color=PINK_HEX)
+    ax.plot([0], [5.2], "o", color=PINK_HEX, ms=5)
+    ax.text(0.3, 5.5, "G", fontsize=8.5, color=PINK_HEX)
     axes_xy(ax, (0, 0), 0, 6.4)
     ax.plot([0], [0], "o", color=GREY_HEX, ms=3)
     ax.text(-0.28, 0.12, "O", fontsize=8, color=GREY_HEX, ha="right", va="bottom")
@@ -556,8 +556,9 @@ def content():
         Q(7, "On rapproche les armatures à la distance L' = 2,00 cm, sans changer la tension. Comment sont modifiées "
              "la valeur du champ, la durée du trajet et la vitesse v<sub>B</sub> ?"),
         P("Partie B. Un accélérateur linéaire", "part"),
-        P("Pour obtenir des ions plus rapides sans augmenter la tension, on place quatre étages identiques à la "
-          "suite. L'ion traverse l'armature B par un trou et entre dans l'étage suivant, soumis à la même tension U."),
+        P("Pour obtenir des ions plus rapides sans augmenter la tension, on place quatre étages à la suite, chacun "
+          "soumis à la même tension U. Deux étages voisins ont une armature en commun : l'armature B du premier "
+          "étage est l'armature d'entrée du deuxième, et l'ion la traverse par un trou."),
         Q(8, "Expliquer pourquoi il faut inverser la polarité des armatures chaque fois que l'ion change d'étage."),
         Q(9, "Quelle est l'énergie cinétique de l'ion, en électronvolts, à la sortie du quatrième étage ? En déduire "
              "la valeur de sa vitesse."),
@@ -753,7 +754,7 @@ def content():
              "du trajet t'<sub>B</sub> = √(2·L' / a'<sub>x</sub>) est divisée par 2 : 0,814 µs. La vitesse "
              "v<sub>B</sub> = √(2·e·U / m) ne dépend pas de L : elle ne change pas. L'ion est accéléré deux fois "
              "plus fort, mais sur une distance deux fois plus courte."),
-        Q(8, "Deux étages voisins ont une armature en commun : B, négative pour le premier étage, serait l'armature "
+        Q(8, "Deux étages voisins ont une armature en commun : B, négative pour le premier étage, est l'armature "
              "de départ du deuxième. Sans inversion, le champ du deuxième étage serait orienté vers B et freinerait "
              "l'ion. En inversant la polarité pendant que l'ion change d'étage, le champ est toujours orienté dans "
              "le sens du mouvement."),

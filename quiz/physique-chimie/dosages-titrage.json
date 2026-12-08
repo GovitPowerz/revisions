@@ -7,7 +7,7 @@
       "question": "Qu'est-ce qui distingue un dosage par titrage d'un dosage par étalonnage ?",
       "reponses": [
         "Il repose sur une réaction chimique qui consomme l'espèce dosée",
-        "Il compare l'échantillon à une gamme de solutions étalons",
+        "Il compare une mesure sur l'échantillon à celles de solutions étalons",
         "Il ne nécessite aucune solution de concentration connue",
         "Il ne s'applique qu'aux espèces colorées ou ioniques"
       ],
@@ -108,9 +108,9 @@
       "categorie": "Suivi conductimétrique",
       "question": "Sur la courbe d'un titrage conductimétrique, comment repère-t-on le volume équivalent ?",
       "reponses": [
-        "C'est l'abscisse du point d'intersection des deux portions de droite",
-        "C'est l'abscisse du point où la conductivité s'annule",
-        "C'est l'abscisse du milieu du saut de conductivité",
+        "C'est l'abscisse de l'intersection des deux portions de droite",
+        "C'est l'abscisse du point où la conductivité du mélange s'annule",
+        "C'est l'abscisse du milieu du saut brutal de conductivité",
         "C'est l'abscisse du point où la conductivité est maximale"
       ],
       "explication": "La courbe σ = f(V) est formée de deux portions de droite de pentes différentes. On modélise chacune par une droite, et le volume équivalent est l'abscisse de leur point d'intersection. La conductivité ne s'annule pas à l'équivalence, car il reste des ions spectateurs. Il n'y a pas de saut : c'est la courbe d'un suivi pH-métrique qui en présente un."
@@ -119,10 +119,10 @@
       "categorie": "Suivi conductimétrique",
       "question": "Pourquoi ajoute-t-on souvent un grand volume d'eau distillée à la prise d'essai avant un titrage conductimétrique ?",
       "reponses": [
-        "Pour négliger la dilution due aux ajouts et obtenir des portions de droite",
-        "Pour augmenter la conductivité de la solution titrée",
-        "Pour ralentir la réaction support et mieux repérer l'équivalence",
-        "Pour diminuer le volume équivalent du titrage"
+        "Pour rendre la dilution négligeable et obtenir des portions de droite",
+        "Pour augmenter la conductivité initiale de la solution à titrer",
+        "Pour ralentir la réaction support et repérer plus facilement l'équivalence",
+        "Pour diminuer le volume équivalent et raccourcir le titrage"
       ],
       "explication": "Chaque ajout de solution titrante augmente le volume du mélange, ce qui dilue tous les ions et courbe le graphique. Si le volume initial est grand devant le volume versé, cette dilution devient négligeable et les points s'alignent sur deux droites. L'eau ajoutée diminue la conductivité et ne change pas le volume équivalent."
     },
@@ -176,10 +176,10 @@
       "categorie": "Suivi pH-métrique",
       "question": "Dans la méthode des tangentes, on trace deux tangentes à la courbe pH = f(V), parallèles entre elles, de part et d'autre du saut de pH. Comment obtient-on ensuite le point d'équivalence ?",
       "reponses": [
-        "C'est l'intersection de la courbe et de la parallèle équidistante des deux tangentes",
-        "C'est le point d'intersection des deux tangentes que l'on vient de tracer",
-        "C'est le point de la courbe pour lequel le pH est exactement égal à 7",
-        "C'est le point où la première tangente coupe l'axe des abscisses"
+        "C'est l'intersection de la courbe et de la parallèle équidistante des tangentes",
+        "C'est le point d'intersection des deux tangentes parallèles que l'on vient de tracer",
+        "C'est le point de la courbe pour lequel le pH du mélange est exactement égal à 7",
+        "C'est le point où la première tangente tracée coupe l'axe des abscisses"
       ],
       "explication": "On trace une perpendiculaire aux deux tangentes, on repère le milieu du segment qu'elles y découpent, puis on trace la droite parallèle aux tangentes passant par ce milieu. Elle coupe la courbe au point d'équivalence E, d'abscisse V<sub>E</sub> et d'ordonnée pH<sub>E</sub>. Deux droites parallèles ne se coupent pas : l'intersection de deux droites, c'est la méthode du suivi conductimétrique."
     },
@@ -188,9 +188,9 @@
       "question": "Avec un tableur, on trace la dérivée dpH/dV en fonction du volume V de solution titrante versé. Où lit-on le volume équivalent ?",
       "reponses": [
         "À l'abscisse de l'extremum (le pic) de la courbe dérivée",
-        "À l'abscisse du point où la dérivée s'annule",
-        "À l'abscisse du point où la dérivée vaut 7",
-        "À l'ordonnée du sommet du pic de la courbe dérivée"
+        "À l'abscisse du point où la courbe dérivée s'annule",
+        "À l'abscisse du point où la courbe dérivée vaut 7",
+        "À l'ordonnée du sommet du pic de la courbe dérivée dpH/dV"
       ],
       "explication": "À l'équivalence, le pH varie le plus vite : la pente de la courbe pH = f(V) est la plus forte, donc sa dérivée passe par un extremum. C'est un maximum si la solution titrante est une base (pH croissant), un minimum si c'est un acide. Le volume équivalent est une abscisse : l'ordonnée du pic n'a pas d'intérêt ici."
     },
