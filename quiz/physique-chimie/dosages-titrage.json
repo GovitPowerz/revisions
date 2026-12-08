@@ -1,0 +1,232 @@
+{
+  "titre": "Dosages par titrage",
+  "niveau": "Terminale, spécialité physique-chimie",
+  "questions": [
+    {
+      "categorie": "Principe et exploitation",
+      "question": "Qu'est-ce qui distingue un dosage par titrage d'un dosage par étalonnage ?",
+      "reponses": [
+        "Il repose sur une réaction chimique qui consomme l'espèce dosée",
+        "Il compare l'échantillon à une gamme de solutions étalons",
+        "Il ne nécessite aucune solution de concentration connue",
+        "Il ne s'applique qu'aux espèces colorées ou ioniques"
+      ],
+      "explication": "Dans un titrage, l'espèce dosée (le réactif titré) réagit avec un réactif titrant apporté par une solution de concentration connue : la méthode est destructive. Un dosage par étalonnage compare une grandeur physique (absorbance, conductivité) à celle de solutions étalons, sans transformer l'échantillon. Dans les deux cas, il faut au moins une solution de concentration connue."
+    },
+    {
+      "categorie": "Principe et exploitation",
+      "question": "Comment définit-on l'équivalence d'un titrage ?",
+      "reponses": [
+        "Les réactifs titrant et titré ont été introduits dans les proportions stœchiométriques",
+        "Les réactifs titrant et titré ont été introduits en quantités de matière égales",
+        "Les solutions titrante et titrée ont été mélangées en volumes exactement égaux",
+        "Le pH du mélange réactionnel est devenu exactement égal à 7"
+      ],
+      "explication": "À l'équivalence, les deux réactifs ont été apportés dans les proportions de l'équation de la réaction support : ils sont tous deux entièrement consommés. Les quantités de matière ne sont égales que si les nombres stœchiométriques sont égaux. Les volumes n'ont aucune raison d'être égaux, et le pH à l'équivalence ne vaut 7 que dans des cas particuliers."
+    },
+    {
+      "categorie": "Principe et exploitation",
+      "question": "Quelles propriétés doit avoir la réaction support d'un titrage ?",
+      "reponses": [
+        "Totale, rapide et unique",
+        "Totale, lente et unique",
+        "Rapide, limitée et unique",
+        "Totale, rapide et colorée"
+      ],
+      "explication": "Totale, pour que tout le réactif titré soit consommé à l'équivalence ; rapide, pour que la mesure soit stable juste après chaque ajout ; unique, pour que le réactif titrant ne réagisse qu'avec l'espèce dosée. Aucune couleur n'est nécessaire : l'équivalence peut se repérer par un suivi pH-métrique ou conductimétrique."
+    },
+    {
+      "categorie": "Principe et exploitation",
+      "question": "On titre un volume V<sub>1</sub> = 20,0 mL d'une solution. Avec quelle verrerie prélève-t-on ce volume, et où place-t-on la solution titrante ?",
+      "reponses": [
+        "Prélèvement à la pipette jaugée ; solution titrante dans la burette graduée",
+        "Prélèvement à l'éprouvette graduée ; solution titrante dans la burette graduée",
+        "Prélèvement à la burette graduée ; solution titrante dans une fiole jaugée",
+        "Prélèvement au bécher gradué ; solution titrante dans la pipette jaugée"
+      ],
+      "explication": "La concentration cherchée se calcule avec V<sub>1</sub> : ce volume doit être connu avec précision, d'où la pipette jaugée. La burette graduée délivre la solution titrante et permet de lire le volume versé à l'équivalence. L'éprouvette suffit seulement pour l'eau distillée que l'on ajoute ensuite, car ce volume n'intervient dans aucun calcul."
+    },
+    {
+      "categorie": "Principe et exploitation",
+      "question": "On titre V<sub>A</sub> = 20,0 mL d'une solution d'acide méthanoïque HCOOH par une solution d'hydroxyde de sodium de concentration c<sub>B</sub> = 0,100 mol·L<sup>−1</sup>. La réaction support est HCOOH + HO<sup>−</sup> → HCOO<sup>−</sup> + H<sub>2</sub>O et le volume équivalent vaut V<sub>E</sub> = 12,4 mL. Quelle est la concentration c<sub>A</sub> de l'acide ?",
+      "reponses": [
+        "6,20 × 10<sup>−2</sup> mol·L<sup>−1</sup>",
+        "1,61 × 10<sup>−1</sup> mol·L<sup>−1</sup>",
+        "1,24 × 10<sup>−3</sup> mol·L<sup>−1</sup>",
+        "3,10 × 10<sup>−2</sup> mol·L<sup>−1</sup>"
+      ],
+      "explication": "À l'équivalence, la quantité d'ions hydroxyde versée, c<sub>B</sub>·V<sub>E</sub>, est égale à la quantité d'acide initialement présente, c<sub>A</sub>·V<sub>A</sub>, car les nombres stœchiométriques valent 1. Donc c<sub>A</sub> = c<sub>B</sub>·V<sub>E</sub> / V<sub>A</sub> = 0,100 × 12,4 / 20,0 = 6,20 × 10<sup>−2</sup> mol·L<sup>−1</sup>. 1,61 × 10<sup>−1</sup> vient des deux volumes échangés ; 1,24 × 10<sup>−3</sup> est la quantité de matière, en moles, pas la concentration.",
+      "indice": "À l'équivalence, la quantité d'ions HO<sup>−</sup> versée est égale à la quantité d'acide de départ."
+    },
+    {
+      "categorie": "Principe et exploitation",
+      "question": "On titre V<sub>1</sub> = 10,0 mL d'une solution d'acide oxalique H<sub>2</sub>C<sub>2</sub>O<sub>4</sub> par une solution d'hydroxyde de sodium de concentration c = 0,100 mol·L<sup>−1</sup>. La réaction support est H<sub>2</sub>C<sub>2</sub>O<sub>4</sub> + 2 HO<sup>−</sup> → C<sub>2</sub>O<sub>4</sub><sup>2−</sup> + 2 H<sub>2</sub>O et V<sub>E</sub> = 16,0 mL. Quelle est la concentration c<sub>1</sub> de l'acide oxalique ?",
+      "reponses": [
+        "8,00 × 10<sup>−2</sup> mol·L<sup>−1</sup>",
+        "1,60 × 10<sup>−1</sup> mol·L<sup>−1</sup>",
+        "3,20 × 10<sup>−1</sup> mol·L<sup>−1</sup>",
+        "6,25 × 10<sup>−2</sup> mol·L<sup>−1</sup>"
+      ],
+      "explication": "La quantité d'ions hydroxyde versée à l'équivalence est n = c·V<sub>E</sub> = 1,60 × 10<sup>−3</sup> mol. Il en faut deux pour une molécule d'acide oxalique : n<sub>1</sub> = n / 2 = 8,00 × 10<sup>−4</sup> mol, donc c<sub>1</sub> = n<sub>1</sub> / V<sub>1</sub> = 8,00 × 10<sup>−2</sup> mol·L<sup>−1</sup>. 1,60 × 10<sup>−1</sup> oublie le nombre stœchiométrique 2, et 3,20 × 10<sup>−1</sup> l'utilise à l'envers. La relation c<sub>1</sub>·V<sub>1</sub> = c·V<sub>E</sub> n'est vraie que pour une réaction « un pour un ».",
+      "indice": "Pour consommer une mole d'acide oxalique, il faut deux moles d'ions hydroxyde."
+    },
+    {
+      "categorie": "Principe et exploitation",
+      "question": "Avant de commencer un titrage, on ajoute 50 mL d'eau distillée dans le bécher qui contient la prise d'essai. Quel est l'effet sur le volume équivalent ?",
+      "reponses": [
+        "Aucun : la quantité de matière de réactif titré n'a pas changé",
+        "Il diminue : la solution titrée est moins concentrée",
+        "Il augmente : le volume de solution à titrer est plus grand",
+        "Il double : la solution titrée est deux fois plus diluée"
+      ],
+      "explication": "Le volume équivalent dépend de la quantité de matière de réactif titré présente dans le bécher, pas de sa concentration. Ajouter de l'eau dilue la solution, mais ne change pas cette quantité : il faut exactement autant de réactif titrant pour la consommer. C'est pourquoi on peut ajouter de l'eau pour immerger une sonde ou pour un suivi conductimétrique."
+    },
+    {
+      "categorie": "Principe et exploitation",
+      "question": "Un titrage montre qu'une solution commerciale d'hydroxyde de sodium a une concentration c<sub>0</sub> = 6,0 mol·L<sup>−1</sup>. Sa densité est d = 1,20 et M(NaOH) = 40,0 g·mol<sup>−1</sup>. Quel est son pourcentage massique en hydroxyde de sodium ?",
+      "reponses": [
+        "20 %",
+        "24 %",
+        "29 %",
+        "5,0 %"
+      ],
+      "explication": "Un litre de solution a une masse de 1,20 kg, soit 1200 g, et contient 6,0 × 40,0 = 240 g d'hydroxyde de sodium : le pourcentage massique vaut 240 / 1200 = 0,20, soit 20 %. Diviser par 1000 g, la masse d'un litre d'eau, donne 24 % : c'est oublier la densité. Multiplier par la densité au lieu de diviser donne 29 %.",
+      "indice": "Raisonne sur un litre de solution : quelle est sa masse, et quelle masse de soluté contient-il ?"
+    },
+    {
+      "categorie": "Suivi conductimétrique",
+      "question": "À quelle condition peut-on suivre un titrage par conductimétrie ?",
+      "reponses": [
+        "La réaction support fait intervenir des ions",
+        "La réaction support est une réaction acide-base",
+        "L'un des réactifs est une espèce colorée",
+        "La solution titrée ne contient aucun ion spectateur"
+      ],
+      "explication": "La conductivité d'une solution dépend de la nature et de la concentration de ses ions. Si la réaction support consomme ou forme des ions, la conductivité évolue différemment avant et après l'équivalence, ce qui permet de la repérer. La réaction peut être une précipitation aussi bien qu'une réaction acide-base, et les ions spectateurs ne gênent pas."
+    },
+    {
+      "categorie": "Suivi conductimétrique",
+      "question": "Sur la courbe d'un titrage conductimétrique, comment repère-t-on le volume équivalent ?",
+      "reponses": [
+        "C'est l'abscisse du point d'intersection des deux portions de droite",
+        "C'est l'abscisse du point où la conductivité s'annule",
+        "C'est l'abscisse du milieu du saut de conductivité",
+        "C'est l'abscisse du point où la conductivité est maximale"
+      ],
+      "explication": "La courbe σ = f(V) est formée de deux portions de droite de pentes différentes. On modélise chacune par une droite, et le volume équivalent est l'abscisse de leur point d'intersection. La conductivité ne s'annule pas à l'équivalence, car il reste des ions spectateurs. Il n'y a pas de saut : c'est la courbe d'un suivi pH-métrique qui en présente un."
+    },
+    {
+      "categorie": "Suivi conductimétrique",
+      "question": "Pourquoi ajoute-t-on souvent un grand volume d'eau distillée à la prise d'essai avant un titrage conductimétrique ?",
+      "reponses": [
+        "Pour négliger la dilution due aux ajouts et obtenir des portions de droite",
+        "Pour augmenter la conductivité de la solution titrée",
+        "Pour ralentir la réaction support et mieux repérer l'équivalence",
+        "Pour diminuer le volume équivalent du titrage"
+      ],
+      "explication": "Chaque ajout de solution titrante augmente le volume du mélange, ce qui dilue tous les ions et courbe le graphique. Si le volume initial est grand devant le volume versé, cette dilution devient négligeable et les points s'alignent sur deux droites. L'eau ajoutée diminue la conductivité et ne change pas le volume équivalent."
+    },
+    {
+      "categorie": "Suivi conductimétrique",
+      "question": "On titre de l'acide chlorhydrique (H<sub>3</sub>O<sup>+</sup>, Cl<sup>−</sup>) par une solution d'hydroxyde de sodium (Na<sup>+</sup>, HO<sup>−</sup>). Conductivités molaires ioniques, en mS·m<sup>2</sup>·mol<sup>−1</sup> : H<sub>3</sub>O<sup>+</sup> 35,0 ; HO<sup>−</sup> 19,9 ; Cl<sup>−</sup> 7,6 ; Na<sup>+</sup> 5,0. Pourquoi la conductivité diminue-t-elle fortement avant l'équivalence ?",
+      "reponses": [
+        "Chaque ion H<sub>3</sub>O<sup>+</sup> consommé est remplacé par un ion Na<sup>+</sup>, bien moins conducteur",
+        "Chaque ion Cl<sup>−</sup> consommé est remplacé par un ion HO<sup>−</sup>, bien moins conducteur",
+        "Les ions HO<sup>−</sup> versés s'accumulent dans le bécher et font chuter la conductivité",
+        "Le mélange est de plus en plus dilué par l'eau de la solution titrante"
+      ],
+      "explication": "Avant l'équivalence, chaque ion HO<sup>−</sup> versé réagit aussitôt avec un ion H<sub>3</sub>O<sup>+</sup>. Le bilan dans le bécher : un ion H<sub>3</sub>O<sup>+</sup> (λ = 35,0) disparaît, un ion Na<sup>+</sup> (λ = 5,0) arrive, et la quantité d'ions Cl<sup>−</sup> ne change pas. La conductivité chute. Après l'équivalence, les ions Na<sup>+</sup> et HO<sup>−</sup> s'accumulent sans réagir et la conductivité remonte.",
+      "indice": "Fais l'inventaire des ions avant l'équivalence : lesquels disparaissent, lesquels apparaissent ?"
+    },
+    {
+      "categorie": "Suivi conductimétrique",
+      "question": "On titre les ions chlorure d'une eau par une solution de nitrate d'argent (Ag<sup>+</sup>, NO<sub>3</sub><sup>−</sup>). La réaction support est Ag<sup>+</sup> + Cl<sup>−</sup> → AgCl(s). Que peut-on dire des ions nitrate ?",
+      "reponses": [
+        "Ils sont spectateurs, mais ils contribuent à la conductivité du mélange",
+        "Ils sont spectateurs, donc ils n'interviennent pas dans la conductivité",
+        "Ils réagissent avec les ions chlorure une fois l'équivalence passée",
+        "Ils précipitent avec les ions argent tant que l'équivalence n'est pas atteinte"
+      ],
+      "explication": "Un ion spectateur ne participe pas à la réaction, mais il conduit le courant : la loi de Kohlrausch additionne les contributions de tous les ions présents. Avant l'équivalence, chaque ion Cl<sup>−</sup> qui précipite est remplacé dans la solution par un ion NO<sub>3</sub><sup>−</sup>, un peu moins conducteur : la conductivité baisse légèrement. Oublier les ions spectateurs empêche d'expliquer la pente de la courbe."
+    },
+    {
+      "categorie": "Suivi conductimétrique",
+      "question": "On titre de l'acide éthanoïque par une solution d'hydroxyde de sodium (Na<sup>+</sup>, HO<sup>−</sup>) : CH<sub>3</sub>COOH + HO<sup>−</sup> → CH<sub>3</sub>COO<sup>−</sup> + H<sub>2</sub>O. Conductivités molaires ioniques, en mS·m<sup>2</sup>·mol<sup>−1</sup> : HO<sup>−</sup> 19,9 ; Na<sup>+</sup> 5,0 ; CH<sub>3</sub>COO<sup>−</sup> 4,1. Quelle est l'allure de la courbe σ = f(V) ?",
+      "reponses": [
+        "σ augmente lentement, puis plus fortement après l'équivalence",
+        "σ diminue fortement, puis augmente après l'équivalence",
+        "σ augmente fortement, puis reste constante après l'équivalence",
+        "σ diminue lentement, puis reste constante après l'équivalence"
+      ],
+      "explication": "L'acide éthanoïque est une molécule : il ne conduit presque pas le courant. Avant l'équivalence, chaque ajout fait apparaître un ion Na<sup>+</sup> et un ion CH<sub>3</sub>COO<sup>−</sup>, peu conducteurs : σ augmente lentement. Après l'équivalence, ce sont des ions Na<sup>+</sup> et HO<sup>−</sup> qui s'accumulent, et HO<sup>−</sup> est très conducteur : la pente est plus forte. La courbe en V, d'abord décroissante, est celle d'un acide fort, dont les ions H<sub>3</sub>O<sup>+</sup> disparaissent.",
+      "indice": "L'acide éthanoïque n'est pas un ion : au départ, la solution conduit très peu."
+    },
+    {
+      "categorie": "Suivi pH-métrique",
+      "question": "On titre une solution d'ammoniac NH<sub>3</sub>, une base, par de l'acide chlorhydrique, avec un suivi pH-métrique. Quelle est l'allure de la courbe pH = f(V) ?",
+      "reponses": [
+        "Décroissante, avec une chute brutale du pH à l'équivalence",
+        "Croissante, avec une hausse brutale du pH à l'équivalence",
+        "Décroissante, formée de deux portions de droite",
+        "Constante, puis croissante après l'équivalence"
+      ],
+      "explication": "Le bécher contient une base : le pH de départ est élevé. On y verse un acide, donc le pH diminue ; la courbe est décroissante et présente un saut de pH vers le bas à l'équivalence. La courbe serait croissante si la solution titrante était une base. Les deux portions de droite sont la signature d'un suivi conductimétrique."
+    },
+    {
+      "categorie": "Suivi pH-métrique",
+      "question": "Dans la méthode des tangentes, on trace deux tangentes à la courbe pH = f(V), parallèles entre elles, de part et d'autre du saut de pH. Comment obtient-on ensuite le point d'équivalence ?",
+      "reponses": [
+        "C'est l'intersection de la courbe et de la parallèle équidistante des deux tangentes",
+        "C'est le point d'intersection des deux tangentes que l'on vient de tracer",
+        "C'est le point de la courbe pour lequel le pH est exactement égal à 7",
+        "C'est le point où la première tangente coupe l'axe des abscisses"
+      ],
+      "explication": "On trace une perpendiculaire aux deux tangentes, on repère le milieu du segment qu'elles y découpent, puis on trace la droite parallèle aux tangentes passant par ce milieu. Elle coupe la courbe au point d'équivalence E, d'abscisse V<sub>E</sub> et d'ordonnée pH<sub>E</sub>. Deux droites parallèles ne se coupent pas : l'intersection de deux droites, c'est la méthode du suivi conductimétrique."
+    },
+    {
+      "categorie": "Suivi pH-métrique",
+      "question": "Avec un tableur, on trace la dérivée dpH/dV en fonction du volume V de solution titrante versé. Où lit-on le volume équivalent ?",
+      "reponses": [
+        "À l'abscisse de l'extremum (le pic) de la courbe dérivée",
+        "À l'abscisse du point où la dérivée s'annule",
+        "À l'abscisse du point où la dérivée vaut 7",
+        "À l'ordonnée du sommet du pic de la courbe dérivée"
+      ],
+      "explication": "À l'équivalence, le pH varie le plus vite : la pente de la courbe pH = f(V) est la plus forte, donc sa dérivée passe par un extremum. C'est un maximum si la solution titrante est une base (pH croissant), un minimum si c'est un acide. Le volume équivalent est une abscisse : l'ordonnée du pic n'a pas d'intérêt ici."
+    },
+    {
+      "categorie": "Suivi pH-métrique",
+      "question": "Le pH à l'équivalence d'un titrage vaut pH<sub>E</sub> = 8,7. Quel indicateur coloré convient pour repérer cette équivalence ?",
+      "reponses": [
+        "La phénolphtaléine (zone de virage : 8,2 – 10,0)",
+        "Le bleu de bromothymol (zone de virage : 6,0 – 7,6)",
+        "Le vert de bromocrésol (zone de virage : 3,8 – 5,4)",
+        "L'hélianthine (zone de virage : 3,1 – 4,4)"
+      ],
+      "explication": "Un indicateur coloré convient si sa zone de virage contient le pH à l'équivalence : il change alors de couleur pendant le saut de pH. Seule la zone de la phénolphtaléine, de 8,2 à 10,0, contient 8,7. Le bleu de bromothymol ne convient que si pH<sub>E</sub> est proche de 7. Il faut donc connaître pH<sub>E</sub>, par exemple grâce à un premier titrage pH-métrique."
+    },
+    {
+      "categorie": "Suivi pH-métrique",
+      "question": "On titre un acide par une solution d'hydroxyde de sodium. Quel est le réactif limitant de la réaction support avant l'équivalence, puis après ?",
+      "reponses": [
+        "Avant : l'ion HO<sup>−</sup> versé ; après : l'acide titré",
+        "Avant : l'acide titré ; après : l'ion HO<sup>−</sup> versé",
+        "L'acide titré, avant comme après l'équivalence",
+        "L'ion HO<sup>−</sup> versé, avant comme après l'équivalence"
+      ],
+      "explication": "Avant l'équivalence, on n'a pas encore versé assez de solution titrante : chaque ion HO<sup>−</sup> versé est consommé, c'est le réactif limitant, et il reste de l'acide. Après l'équivalence, tout l'acide a réagi : c'est lui le réactif limitant, et les ions HO<sup>−</sup> versés en plus s'accumulent. Le réactif limitant change donc à l'équivalence, où les deux sont entièrement consommés."
+    },
+    {
+      "categorie": "Suivi pH-métrique",
+      "question": "On titre 20,0 mL d'acide chlorhydrique par une solution d'hydroxyde de sodium de concentration c<sub>B</sub> = 0,100 mol·L<sup>−1</sup>. Le volume équivalent est V<sub>E</sub> = 12,0 mL. Quelle quantité d'ions HO<sup>−</sup> le bécher contient-il quand on a versé V = 15,0 mL ?",
+      "reponses": [
+        "3,0 × 10<sup>−4</sup> mol",
+        "1,5 × 10<sup>−3</sup> mol",
+        "1,2 × 10<sup>−3</sup> mol",
+        "2,7 × 10<sup>−3</sup> mol"
+      ],
+      "explication": "Après l'équivalence, les ions HO<sup>−</sup> ne sont plus consommés : il reste ceux versés en trop, soit c<sub>B</sub>·(V − V<sub>E</sub>) = 0,100 × 3,0 × 10<sup>−3</sup> = 3,0 × 10<sup>−4</sup> mol. 1,5 × 10<sup>−3</sup> mol est la quantité totale versée, comme si rien n'avait réagi ; 1,2 × 10<sup>−3</sup> mol est la quantité consommée jusqu'à l'équivalence.",
+      "indice": "Seuls les ions versés après l'équivalence restent dans le bécher."
+    }
+  ]
+}
