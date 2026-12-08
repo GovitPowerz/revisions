@@ -57,6 +57,22 @@
           "fichier": "quiz/physique-chimie/dosages-spectres-ir-2.json"
         },
         {
+          "id": "dosages-titrage",
+          "titre": "Dosages par titrage",
+          "niveau": "Terminale spécialité",
+          "description": "Équivalence et réaction support, exploitation d'un titrage, pourcentage massique et densité, suivi conductimétrique (pentes, volume équivalent), suivi pH-métrique (tangentes, dérivée, indicateur coloré).",
+          "questions": 20,
+          "fichier": "quiz/physique-chimie/dosages-titrage.json"
+        },
+        {
+          "id": "mouvement-champ-uniforme",
+          "titre": "Mouvement dans un champ uniforme",
+          "niveau": "Terminale spécialité",
+          "description": "Chute libre et deuxième loi de Newton, équations horaires, trajectoire, condensateur plan, particule chargée dans un champ électrique, accélérateur linéaire, énergie mécanique et théorème de l'énergie cinétique.",
+          "questions": 20,
+          "fichier": "quiz/physique-chimie/mouvement-champ-uniforme.json"
+        },
+        {
           "id": "energie-monde-empreinte-carbone",
           "titre": "L'énergie dans le monde : ressources, consommation et empreinte carbone",
           "niveau": "Terminale enseignement scientifique",
@@ -77,6 +93,18 @@
           "niveau": "Terminale spécialité",
           "description": "Le bleu patenté d'un sirop de menthe, les pastilles d'un absorbeur d'humidité, le sucre d'une limonade, deux flacons sans étiquette, la caféine d'une boisson énergisante.",
           "fichier": "exercices/physique-chimie/dosages-spectres-ir-serie-2.pdf"
+        },
+        {
+          "titre": "Dosages par titrage : série 1",
+          "niveau": "Terminale spécialité",
+          "description": "Par difficulté croissante : le dioxyde de soufre d'un vin blanc, un déboucheur de canalisations, un détartrant pour cafetière, un comprimé d'ibuprofène, l'électrolyte d'une batterie au plomb.",
+          "fichier": "exercices/physique-chimie/dosages-titrage-serie-1.pdf"
+        },
+        {
+          "titre": "Mouvement dans un champ uniforme : série 1",
+          "niveau": "Terminale spécialité",
+          "description": "Par difficulté croissante : le plongeon de haut vol, un canon à ions argon, la pénalité au rugby, le lancer franc au basket, l'imprimante à jet d'encre continu.",
+          "fichier": "exercices/physique-chimie/mouvement-champ-uniforme-serie-1.pdf"
         }
       ]
     },

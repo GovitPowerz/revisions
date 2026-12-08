@@ -1,0 +1,233 @@
+{
+  "titre": "Mouvement dans un champ uniforme",
+  "niveau": "Terminale, spécialité physique-chimie",
+  "questions": [
+    {
+      "categorie": "Champ de pesanteur",
+      "question": "Quand dit-on qu'un système est en chute libre ?",
+      "reponses": [
+        "Quand il n'est soumis qu'à son poids",
+        "Quand il tombe à la verticale, sans vitesse initiale",
+        "Quand il tombe à vitesse constante",
+        "Quand l'action de l'air compense son poids"
+      ],
+      "explication": "Un système est en chute libre quand le poids est la seule force qui s'exerce sur lui : on néglige toute action de l'air. Cela ne dit rien de sa vitesse initiale : un ballon lancé vers le haut est en chute libre dès qu'il a quitté la main, même pendant qu'il monte. Et si l'air compensait le poids, la vitesse serait constante : ce ne serait plus une chute libre."
+    },
+    {
+      "categorie": "Champ de pesanteur",
+      "question": "On lâche en même temps, sans vitesse initiale, une bille d'acier et une bille de liège de même diamètre. On néglige l'action de l'air. Que peut-on dire de leurs accélérations ?",
+      "reponses": [
+        "Elles sont égales : chaque bille a pour accélération g",
+        "Celle de la bille d'acier est plus grande, car son poids est plus grand",
+        "Celle de la bille de liège est plus grande, car elle est plus légère",
+        "Elles sont nulles : en chute libre, la vitesse reste constante"
+      ],
+      "explication": "Sur un axe vertical orienté vers le bas, la deuxième loi de Newton donne m·a<sub>y</sub> = m·g : la masse se simplifie et le vecteur accélération est égal au champ de pesanteur, quelle que soit la bille. La bille d'acier a un poids plus grand, mais aussi une inertie plus grande, exactement dans la même proportion. Le mouvement est uniformément accéléré : la vitesse augmente, elle n'est pas constante.",
+      "indice": "Écris la deuxième loi de Newton et regarde ce que devient la masse."
+    },
+    {
+      "categorie": "Champ de pesanteur",
+      "question": "Un ballon est lancé à v<sub>0</sub> = 20,0 m·s<sup>−1</sup> dans une direction qui fait un angle α = 30° au-dessus de l'horizontale. L'axe (Ox) est horizontal, dans le sens du tir, et l'axe (Oy) est vertical vers le haut. Quelles sont les coordonnées du vecteur vitesse initiale ?",
+      "reponses": [
+        "v<sub>0x</sub> = 17,3 m·s<sup>−1</sup> et v<sub>0y</sub> = 10,0 m·s<sup>−1</sup>",
+        "v<sub>0x</sub> = 10,0 m·s<sup>−1</sup> et v<sub>0y</sub> = 17,3 m·s<sup>−1</sup>",
+        "v<sub>0x</sub> = 20,0 m·s<sup>−1</sup> et v<sub>0y</sub> = 11,5 m·s<sup>−1</sup>",
+        "v<sub>0x</sub> = 17,3 m·s<sup>−1</sup> et v<sub>0y</sub> = −10,0 m·s<sup>−1</sup>"
+      ],
+      "explication": "L'angle α est mesuré par rapport à l'horizontale : le cosinus va donc avec l'axe horizontal. v<sub>0x</sub> = v<sub>0</sub>·cos α = 20,0 × cos 30° = 17,3 m·s<sup>−1</sup> et v<sub>0y</sub> = v<sub>0</sub>·sin α = 20,0 × sin 30° = 10,0 m·s<sup>−1</sup>. Échanger sinus et cosinus est l'erreur classique. v<sub>0y</sub> est positive, car le ballon part vers le haut et l'axe est orienté vers le haut."
+    },
+    {
+      "categorie": "Champ de pesanteur",
+      "question": "Un projectile en chute libre est lancé avec une vitesse v<sub>0</sub> qui fait un angle α au-dessus de l'horizontale. L'axe (Oy) est vertical vers le haut. Quelle est l'équation horaire de la coordonnée verticale de sa vitesse ?",
+      "reponses": [
+        "v<sub>y</sub>(t) = −g·t + v<sub>0</sub>·sin α",
+        "v<sub>y</sub>(t) = −g·t + v<sub>0</sub>·cos α",
+        "v<sub>y</sub>(t) = g·t + v<sub>0</sub>·sin α",
+        "v<sub>y</sub>(t) = −½·g·t<sup>2</sup> + v<sub>0</sub>·sin α"
+      ],
+      "explication": "Le champ de pesanteur est dirigé vers le bas et l'axe vers le haut : a<sub>y</sub> = −g. Une primitive donne v<sub>y</sub>(t) = −g·t + C, et la condition initiale v<sub>y</sub>(0) = v<sub>0</sub>·sin α fixe la constante. Le terme en t<sup>2</sup> n'apparaît que dans la position, après une deuxième recherche de primitive.",
+      "indice": "Pars de a<sub>y</sub> = −g et cherche une primitive, sans oublier la constante."
+    },
+    {
+      "categorie": "Champ de pesanteur",
+      "question": "En cherchant une primitive de v<sub>y</sub>(t), on obtient y(t) = −½·g·t<sup>2</sup> + v<sub>0</sub>·sin(α)·t + C. Que représente la constante C ?",
+      "reponses": [
+        "L'altitude du système à l'instant t = 0",
+        "La vitesse verticale du système à t = 0",
+        "L'altitude maximale atteinte par le système",
+        "Une constante qui est toujours nulle"
+      ],
+      "explication": "En remplaçant t par 0, il reste y(0) = C : la constante d'intégration est la coordonnée initiale. Elle n'est nulle que si l'origine du repère est placée à la position de départ. Pour un ballon lancé à 2 m au-dessus du sol, avec l'origine au niveau du sol, C = 2 m."
+    },
+    {
+      "categorie": "Champ de pesanteur",
+      "question": "Un projectile est lancé avec un angle α compris entre 0° et 90° au-dessus de l'horizontale. Que se passe-t-il au sommet de sa trajectoire ?",
+      "reponses": [
+        "v<sub>y</sub> = 0 : la vitesse est horizontale et vaut v<sub>0</sub>·cos α",
+        "v<sub>x</sub> = 0 : la vitesse est verticale et vaut v<sub>0</sub>·sin α",
+        "La vitesse est nulle : le projectile s'arrête un instant",
+        "L'accélération est nulle : le poids ne s'exerce plus"
+      ],
+      "explication": "Au sommet, le projectile a fini de monter et va redescendre : seule la coordonnée verticale de la vitesse s'annule. La coordonnée horizontale v<sub>x</sub> = v<sub>0</sub>·cos α est constante pendant tout le mouvement, donc la vitesse n'est pas nulle (sauf pour un tir vertical). L'accélération, elle, reste égale à g du début à la fin."
+    },
+    {
+      "categorie": "Champ de pesanteur",
+      "question": "Un projectile est lancé à v<sub>0</sub> = 15,0 m·s<sup>−1</sup> avec un angle α = 60° au-dessus de l'horizontale. On prend g = 9,81 m·s<sup>−2</sup>. Au bout de combien de temps atteint-il le sommet de sa trajectoire ?",
+      "reponses": [
+        "1,3 s",
+        "0,76 s",
+        "2,6 s",
+        "1,5 s"
+      ],
+      "explication": "Au sommet, v<sub>y</sub>(t<sub>S</sub>) = −g·t<sub>S</sub> + v<sub>0</sub>·sin α = 0, donc t<sub>S</sub> = v<sub>0</sub>·sin α / g = 15,0 × sin 60° / 9,81 = 1,3 s. 0,76 s vient d'un cosinus à la place du sinus ; 2,6 s est la durée totale du vol jusqu'au retour à l'altitude de départ ; 1,5 s est la valeur v<sub>0</sub> / g d'un tir vertical.",
+      "indice": "Au sommet, la coordonnée verticale de la vitesse s'annule."
+    },
+    {
+      "categorie": "Champ de pesanteur",
+      "question": "On tire deux fois le même projectile depuis le sol, avec la même valeur v<sub>0</sub> de la vitesse initiale : une fois à 30°, une fois à 60° au-dessus de l'horizontale. On néglige l'action de l'air. Que peut-on dire ?",
+      "reponses": [
+        "Les deux tirs ont la même portée, et le tir à 60° monte plus haut",
+        "Le tir à 30° a la plus grande portée, et le tir à 60° monte plus haut",
+        "Le tir à 60° a la plus grande portée et monte aussi plus haut",
+        "Les deux tirs ont la même portée et atteignent la même hauteur"
+      ],
+      "explication": "La portée vaut v<sub>0</sub><sup>2</sup>·sin(2α) / g : or sin 60° = sin 120°, donc les deux tirs retombent au même endroit. Deux angles dont la somme vaut 90° donnent toujours la même portée, et elle est maximale pour 45°. La hauteur maximale v<sub>0</sub><sup>2</sup>·sin<sup>2</sup>α / (2g) augmente avec α : le tir à 60° monte trois fois plus haut. Ces formules ne s'apprennent pas par cœur : il faut savoir les retrouver à partir des équations horaires.",
+      "indice": "La portée est proportionnelle à sin(2α)."
+    },
+    {
+      "categorie": "Champ électrique",
+      "question": "Un condensateur plan a ses armatures distantes de L = 3,0 cm et soumises à une tension U = 600 V. Quelle est la valeur du champ électrique entre les armatures ?",
+      "reponses": [
+        "2,0 × 10<sup>4</sup> V·m<sup>−1</sup>",
+        "2,0 × 10<sup>2</sup> V·m<sup>−1</sup>",
+        "18 V·m<sup>−1</sup>",
+        "5,0 × 10<sup>−5</sup> V·m<sup>−1</sup>"
+      ],
+      "explication": "E = U / L = 600 / (3,0 × 10<sup>−2</sup>) = 2,0 × 10<sup>4</sup> V·m<sup>−1</sup>. La valeur 2,0 × 10<sup>2</sup> vient d'une distance laissée en centimètres, 18 du produit U × L, et 5,0 × 10<sup>−5</sup> du rapport inversé L / U. Retiens aussi le sens de variation : le champ est proportionnel à U et inversement proportionnel à L."
+    },
+    {
+      "categorie": "Champ électrique",
+      "question": "Un électron, de charge −e, est placé sans vitesse initiale entre les armatures d'un condensateur plan chargé. Que fait-il ?",
+      "reponses": [
+        "Il se dirige vers l'armature positive, en sens inverse du champ",
+        "Il se dirige vers l'armature négative, dans le sens du champ",
+        "Il se déplace parallèlement aux armatures, sans les toucher",
+        "Il reste immobile, car sa masse est beaucoup trop faible"
+      ],
+      "explication": "Le champ électrique est perpendiculaire aux armatures et orienté de l'armature positive vers l'armature négative. Le vecteur force électrique est égal à q fois le vecteur champ : pour une charge négative, il est de sens opposé au champ. L'électron part donc vers l'armature positive, ce qui est cohérent : des charges de signes opposés s'attirent. Une particule de charge positive irait dans le sens du champ."
+    },
+    {
+      "categorie": "Champ électrique",
+      "question": "Dans un même champ électrique uniforme, on compare un proton (charge e) et un électron (charge −e), dont la masse est environ 1800 fois plus petite. On néglige leur poids. Que peut-on dire de leurs accélérations ?",
+      "reponses": [
+        "Celle de l'électron est environ 1800 fois plus grande, et de sens opposé",
+        "Celle du proton est environ 1800 fois plus grande, et de sens opposé",
+        "Elles ont la même valeur, car la force électrique a la même valeur",
+        "Elles sont égales et de même sens, comme dans le champ de pesanteur"
+      ],
+      "explication": "Sur un axe orienté dans le sens du champ, la deuxième loi de Newton donne m·a<sub>x</sub> = q·E, donc a<sub>x</sub> = (q / m)·E. Les deux forces ont la même valeur e·E, mais des sens opposés, et l'accélération est inversement proportionnelle à la masse : celle de l'électron est environ 1800 fois plus grande. C'est la grande différence avec la chute libre, où a = g pour tous les objets : ici, l'accélération dépend du rapport q / m.",
+      "indice": "Écris la deuxième loi de Newton sur un axe orienté dans le sens du champ : m·a<sub>x</sub> = q·E."
+    },
+    {
+      "categorie": "Champ électrique",
+      "question": "Un proton de charge e et de masse m, immobile en O à t = 0, n'est soumis qu'à la force électrique dans un champ uniforme de valeur E. L'axe (Ox) est orienté dans le sens du champ. Quelle est l'équation horaire de sa position ?",
+      "reponses": [
+        "x(t) = e·E·t<sup>2</sup> / (2m)",
+        "x(t) = e·E·t<sup>2</sup> / m",
+        "x(t) = e·E·t / m",
+        "x(t) = m·t<sup>2</sup> / (2·e·E)"
+      ],
+      "explication": "L'accélération a<sub>x</sub> = e·E / m est constante. Une première primitive donne v<sub>x</sub>(t) = (e·E / m)·t, la constante étant nulle car le proton part sans vitesse. Une deuxième donne x(t) = ½·(e·E / m)·t<sup>2</sup>, la constante étant nulle car il part de O. Le mouvement est rectiligne uniformément accéléré. e·E·t / m est la vitesse, pas la position ; sans le facteur ½, on a oublié que la primitive de t est ½·t<sup>2</sup>."
+    },
+    {
+      "categorie": "Champ électrique",
+      "question": "Quand on étudie le mouvement d'un électron ou d'un proton dans un condensateur plan, on néglige presque toujours son poids. Pourquoi ?",
+      "reponses": [
+        "Il est des milliards de fois plus faible que la force électrique",
+        "Il est exactement compensé par la force électrique, de sens opposé",
+        "Une particule chargée n'est pas soumise à la pesanteur terrestre",
+        "Le champ de pesanteur est nul entre les armatures du condensateur"
+      ],
+      "explication": "Pour un proton dans un champ de 10<sup>4</sup> V·m<sup>−1</sup>, la force électrique vaut e·E ≈ 10<sup>−15</sup> N et le poids m·g ≈ 10<sup>−26</sup> N : le rapport des deux est de l'ordre de 10<sup>11</sup>. Le poids existe bien, mais son effet est indécelable. Cette hypothèse se justifie toujours par un calcul d'ordre de grandeur ; elle ne tient plus pour un objet beaucoup plus lourd, comme une gouttelette chargée."
+    },
+    {
+      "categorie": "Champ électrique",
+      "question": "Dans un accélérateur linéaire, une particule traverse une succession de condensateurs plans. Pourquoi inverse-t-on la polarité des armatures chaque fois que la particule passe d'un condensateur au suivant ?",
+      "reponses": [
+        "Pour que le champ soit toujours dans le sens qui accélère la particule",
+        "Pour ramener la particule vers l'entrée et lui faire refaire le parcours",
+        "Pour que la vitesse de la particule reste constante d'un condensateur à l'autre",
+        "Pour éviter que les armatures ne se déchargent au passage de la particule"
+      ],
+      "explication": "Deux condensateurs voisins partagent une armature : sans inversion, le champ du deuxième serait de sens opposé à celui du premier et freinerait la particule. En inversant les charges au bon moment, la particule gagne la même énergie |q|·U à chaque traversée : après n condensateurs, elle a gagné n·|q|·U. On obtient ainsi de très grandes énergies avec des tensions modestes."
+    },
+    {
+      "categorie": "Champ électrique",
+      "question": "Un électron pénètre entre les armatures horizontales d'un condensateur plan avec une vitesse initiale parallèle aux armatures. L'armature du haut est chargée positivement. On néglige le poids. Quelle est sa trajectoire entre les armatures ?",
+      "reponses": [
+        "Un arc de parabole qui s'incurve vers l'armature du haut",
+        "Un arc de parabole qui s'incurve vers l'armature du bas",
+        "Un arc de cercle centré sur l'armature du haut",
+        "Une droite parallèle aux armatures"
+      ],
+      "explication": "La force électrique est constante et perpendiculaire à la vitesse initiale : c'est la même situation qu'un projectile lancé horizontalement dans le champ de pesanteur. Le mouvement est uniforme dans la direction des armatures et uniformément accéléré dans la direction perpendiculaire, d'où une parabole. L'électron, de charge négative, est attiré par l'armature positive : la trajectoire s'incurve vers le haut."
+    },
+    {
+      "categorie": "Aspects énergétiques",
+      "question": "Une pomme se détache d'une branche située à h = 5,0 m du sol, sans vitesse initiale. On néglige l'action de l'air et on prend g = 9,81 m·s<sup>−2</sup>. Quelle est sa vitesse en arrivant au sol ?",
+      "reponses": [
+        "9,9 m·s<sup>−1</sup>",
+        "7,0 m·s<sup>−1</sup>",
+        "49 m·s<sup>−1</sup>",
+        "98 m·s<sup>−1</sup>"
+      ],
+      "explication": "L'énergie mécanique se conserve : m·g·h = ½·m·v<sup>2</sup>, donc v = √(2·g·h) = √(2 × 9,81 × 5,0) = 9,9 m·s<sup>−1</sup>. 7,0 m·s<sup>−1</sup> vient de l'oubli du facteur 2 ; 49 et 98 sont les valeurs de g·h et de 2·g·h, sans la racine carrée. Un contrôle des unités évite cette erreur : g·h s'exprime en m<sup>2</sup>·s<sup>−2</sup>, pas en m·s<sup>−1</sup>.",
+      "indice": "Écris que l'énergie mécanique est la même au départ et à l'arrivée."
+    },
+    {
+      "categorie": "Aspects énergétiques",
+      "question": "Un ballon est lancé vers le haut ; on néglige l'action de l'air. Pendant qu'il monte, comment évoluent son énergie cinétique E<sub>c</sub>, son énergie potentielle de pesanteur E<sub>pp</sub> et son énergie mécanique E<sub>m</sub> ?",
+      "reponses": [
+        "E<sub>c</sub> diminue, E<sub>pp</sub> augmente, E<sub>m</sub> reste constante",
+        "E<sub>c</sub> diminue, E<sub>pp</sub> augmente, E<sub>m</sub> diminue",
+        "E<sub>c</sub> augmente, E<sub>pp</sub> diminue, E<sub>m</sub> reste constante",
+        "E<sub>c</sub> diminue, E<sub>pp</sub> reste constante, E<sub>m</sub> diminue"
+      ],
+      "explication": "En montant, le ballon ralentit (E<sub>c</sub> = ½·m·v<sup>2</sup> diminue) et prend de l'altitude (E<sub>pp</sub> = m·g·y augmente). Le poids est la seule force, et c'est une force conservative : l'énergie mécanique E<sub>m</sub> = E<sub>c</sub> + E<sub>pp</sub> reste constante. L'énergie cinétique perdue est entièrement convertie en énergie potentielle. E<sub>m</sub> ne diminuerait qu'en présence de frottements."
+    },
+    {
+      "categorie": "Aspects énergétiques",
+      "question": "Du haut d'un pont, on lance deux pierres identiques avec la même valeur v<sub>0</sub> de la vitesse : l'une vers le haut, l'autre vers le bas. On néglige l'action de l'air. Que peut-on dire de la valeur de leur vitesse quand elles touchent l'eau ?",
+      "reponses": [
+        "Elle est la même pour les deux pierres",
+        "Elle est plus grande pour la pierre lancée vers le bas",
+        "Elle est plus grande pour la pierre lancée vers le haut",
+        "On ne peut rien dire sans connaître leur masse"
+      ],
+      "explication": "La conservation de l'énergie mécanique donne ½·m·v<sub>0</sub><sup>2</sup> + m·g·h = ½·m·v<sup>2</sup>, soit v = √(v<sub>0</sub><sup>2</sup> + 2·g·h) : ni la direction du lancer ni la masse n'interviennent. La pierre lancée vers le haut repasse d'ailleurs au niveau du pont avec la vitesse v<sub>0</sub>, dirigée vers le bas. Seule la date d'arrivée dans l'eau diffère.",
+      "indice": "L'énergie cinétique ne dépend que de la valeur de la vitesse, pas de sa direction."
+    },
+    {
+      "categorie": "Aspects énergétiques",
+      "question": "Un électron (charge −e, avec e = 1,60 × 10<sup>−19</sup> C), initialement immobile, est accéléré par une tension de 5,0 kV. D'après le théorème de l'énergie cinétique, quelle énergie cinétique acquiert-il ?",
+      "reponses": [
+        "8,0 × 10<sup>−16</sup> J",
+        "8,0 × 10<sup>−19</sup> J",
+        "3,2 × 10<sup>−23</sup> J",
+        "5,0 × 10<sup>3</sup> J"
+      ],
+      "explication": "La variation d'énergie cinétique est égale au travail de la force électrique : E<sub>c</sub> = e·U = 1,60 × 10<sup>−19</sup> × 5,0 × 10<sup>3</sup> = 8,0 × 10<sup>−16</sup> J. 8,0 × 10<sup>−19</sup> J vient d'une tension laissée en kilovolts, 3,2 × 10<sup>−23</sup> du quotient e / U. Quant à 5,0 × 10<sup>3</sup>, c'est bien l'énergie de l'électron, mais en électronvolts : 5,0 keV, avec 1 eV = 1,60 × 10<sup>−19</sup> J."
+    },
+    {
+      "categorie": "Aspects énergétiques",
+      "question": "Une particule de charge q et de masse m, initialement immobile, est accélérée par une tension U : elle atteint la vitesse v. Quelle vitesse atteindrait-elle avec une tension 4U ?",
+      "reponses": [
+        "2v",
+        "4v",
+        "16v",
+        "8v"
+      ],
+      "explication": "Le théorème de l'énergie cinétique donne ½·m·v<sup>2</sup> = |q|·U, donc v = √(2·|q|·U / m) : la vitesse est proportionnelle à la racine carrée de la tension. Avec une tension quatre fois plus grande, l'énergie cinétique est multipliée par 4, mais la vitesse seulement par √4 = 2."
+    }
+  ]
+}
