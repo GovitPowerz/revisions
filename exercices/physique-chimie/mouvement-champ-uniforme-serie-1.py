@@ -361,7 +361,7 @@ def energies():
     fig, ax = plt.subplots(figsize=(3.9, 2.35))
     for e, mk, col, lab, pos in [(ec, "o", PINK_HEX, "a", (0.5, 7.4)), (epp, "s", BLUE_HEX, "b", (0.5, 23.2)),
                                  (ec + epp, "^", NAVY_HEX, "c", (0.5, 29.2))]:
-        ax.plot(t, e, "-", color=col, lw=0.9, marker=mk, ms=3)
+        ax.plot(t, e, "-", color=col, lw=0.9, marker=mk, ms=3, clip_on=False)
         ax.text(*pos, lab, fontsize=9, color=col, fontweight="bold", ha="center")
     ax.set_xlim(0, 1.0)
     ax.set_ylim(0, 32)
@@ -409,7 +409,7 @@ def trajectory(f, xmax, ymax, marks, size=(3.6, 2.2), xlabel="x (m)", ylabel="y 
     for x, y0, y1 in obstacles:
         ax.plot([x, x], [y0, y1], color=NAVY_HEX, lw=2.0)
     for x, y, label, dx, dy in marks:
-        ax.plot([x], [y], "o", color=PINK_HEX, ms=4)
+        ax.plot([x], [y], "o", color=PINK_HEX, ms=4, clip_on=False)
         ax.annotate(label, (x, y), xytext=(dx, dy), textcoords="offset points", fontsize=7.5, color=PINK_HEX)
     ax.set_xlim(0, xmax)
     ax.set_ylim(0, ymax)
@@ -435,6 +435,7 @@ def content():
     g = 9.81
     te = sqrt(2 * 27.0 / g)                                     # exercise 1
     assert round(te, 2) == 2.35 and round(g * te, 1) == 23.0 and round(g * te * 3.6, 1) == 82.9
+    assert round(g * te, 2) == 23.02 and round(23.02 * 3.6, 1) == 82.9
     assert round(70.0 * g) == 687 and round(2 * g * 27.0, 1) == 529.7
     assert round(sqrt(4.0 + 2 * g * 27.0), 1) == 23.1 and round(sqrt(4.0 + 2 * g * 27.0) * 3.6, 1) == 83.2
 
@@ -471,6 +472,7 @@ def content():
     assert round(sqrt(v4 ** 2 - 2 * g * (H4 - h0)), 2) == 5.74 and round(2 * g * (H4 - h0), 1) == 18.6
     assert round(0.5 * m4 * v4 ** 2, 1) == 15.5 and round(m4 * g * h0, 1) == 12.4
     assert round(0.5 * m4 * v4 ** 2 + m4 * g * h0, 1) == 27.8
+    assert round(0.5 * m4 * v4 ** 2, 2) == 15.47 and round(m4 * g * h0, 2) == 12.36 and round(15.47 + 12.36, 1) == 27.8
     assert round(22.0 / (m4 * g), 2) == 3.74 and round(sqrt(2 * 5.9 / m4), 1) == 4.4
     assert round(m4 * g * 3.73, 1) == 22.0 and round(0.5 * m4 * (v4 * cos(a4)) ** 2, 1) == 5.9
 
@@ -626,7 +628,7 @@ def content():
         code(["import numpy as np",
               "import matplotlib.pyplot as plt",
               "m, g = 0.600, 9.81                          # en kg et en N/kg",
-              't, x, y = np.loadtxt("pointage.csv", unpack=True)',
+              't, x, y = np.loadtxt("pointage.txt", unpack=True)',
               "vx = np.gradient(x, t)",
               "vy = np.gradient(y, t)",
               "Ec = ...",
@@ -699,7 +701,7 @@ def content():
         Q(5, f"v<sub>y</sub>(t<sub>e</sub>) = −g·t<sub>e</sub> = −9,81 × 2,346 = −23,0 {MS}, en gardant la valeur non "
              "arrondie de t<sub>e</sub>. Le signe moins indique "
              f"que le plongeur descend ; la valeur de la vitesse est v<sub>e</sub> = 23,0 {MS}, soit "
-             "23,0 × 3,6 = 82,9 km·h<super>−1</super>."),
+             "23,02 × 3,6 = 82,9 km·h<super>−1</super>."),
         Q(6, "Le poids, seule force exercée, est une force conservative : l'énergie mécanique se conserve. Avec "
              "l'énergie potentielle nulle au niveau de l'eau : au départ, E<sub>m</sub> = m·g·h (vitesse nulle) ; à "
              f"l'entrée dans l'eau, E<sub>m</sub> = ½·m·v<sub>e</sub>{SQ} (altitude nulle). Donc v<sub>e</sub> = "
@@ -842,7 +844,7 @@ def content():
              "diminue pendant la montée puis augmente : c'est l'énergie cinétique."),
         QC("L'énergie mécanique reste constante, à 27,8 J : aucune force non conservative ne travaille de façon "
            "mesurable. L'hypothèse est validée. On retrouve la valeur calculée au lâcher : "
-           "15,5 + 12,4 = 27,8 J."),
+           "15,47 + 12,36 = 27,8 J."),
         Q(8, "Au sommet, l'énergie potentielle est maximale : E<sub>pp</sub> ≈ 22,0 J, donc y<sub>S</sub> = "
              "E<sub>pp</sub> / (m·g) = 22,0 / (0,600 × 9,81) = 3,74 m, en accord avec la question 4."),
         QC("Au même instant, l'énergie cinétique est minimale mais non nulle : E<sub>c</sub> ≈ 5,9 J, donc "

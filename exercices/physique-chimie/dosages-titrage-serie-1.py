@@ -250,7 +250,7 @@ def ph_figure(f, ve, vmax, ticks=2, tangents=None):
     vm = measure_volumes(ve, vmax)
     if tangents is None:
         fig, (ax, ad) = plt.subplots(2, 1, figsize=(4.2, 3.8), sharex=True, height_ratios=[2.1, 1])
-        ad.plot(vm, np.gradient(f(vm), vm), color=PINK_HEX, lw=1.0, marker="+", ms=3.5, mew=0.8)
+        ad.plot(vm, np.gradient(f(vm), vm), color=PINK_HEX, lw=1.0, marker="+", ms=3.5, mew=0.8, clip_on=False)
         ad.set_ylabel("dpH/dV (mL$^{-1}$)", fontsize=8)
         ad.set_xlabel("V (mL)", fontsize=8)
         graph_style(ad)
@@ -272,7 +272,7 @@ def ph_figure(f, ve, vmax, ticks=2, tangents=None):
         ax.plot([ve], [phe], "o", color=PINK_HEX, ms=4)
         ax.annotate("E", (ve, phe), xytext=(5, 2), textcoords="offset points", fontsize=8, color=PINK_HEX)
     ax.plot(vs, f(vs), color=BLUE_HEX, lw=1.0)
-    ax.plot(vm, f(vm), "+", color=NAVY_HEX, ms=4.5, mew=0.9)
+    ax.plot(vm, f(vm), "+", color=NAVY_HEX, ms=4.5, mew=0.9, clip_on=False)
     ax.set_xlim(0, vmax)
     ax.set_ylim(0, 14)
     ax.set_yticks(range(0, 15, 2))
@@ -300,7 +300,7 @@ def sigma_figure(f, ve, vmax, ymax, solution=False):
         ax.plot(xs, np.polyval(b, xs), color=BLUE_HEX, lw=0.9)
         ax.plot([vi, vi], [0, np.polyval(a, vi)], "--", color=PINK_HEX, lw=0.9)
         ax.annotate("V$_E$", (vi, 0), xytext=(4, 6), textcoords="offset points", fontsize=9, color=PINK_HEX)
-    ax.plot(v, f(v), "+", color=NAVY_HEX, ms=5.5, mew=1.0)
+    ax.plot(v, f(v), "+", color=NAVY_HEX, ms=5.5, mew=1.0, clip_on=False)
     ax.set_xlim(0, vmax)
     ax.set_ylim(0, ymax)
     ax.set_xticks(np.arange(0, vmax + 0.1, 2))
@@ -522,7 +522,7 @@ def content():
         side_by_side([img(png(sigma_figure(descaler, 10.0, 20, 200)), 8.0 * cm),
                       P("Figure 3. Conductivité du mélange en fonction du volume versé.", "cap")],
                      [donnees([f"M({SULF}) = 97,1 {GMOL}.",
-                               f"Conductivités molaires ioniques λ, en {LAM_UNIT} : {H3O} 35,0 ; {HO} 19,9 ; "
+                               f"Conductivités molaires ioniques λ, en {LAM_UNIT} :<br/>{H3O} 35,0 ; {HO} 19,9 ; "
                                f"{NA} 5,0 ; {SULFM} 4,8.",
                                f"Couples acide-base : {H3O} / {H2O} et {H2O} / {HO}."], 7.8 * cm)],
                      widths=[8.6 * cm, 8.0 * cm]),
@@ -608,9 +608,10 @@ def content():
           f"2 {H3O}(aq) + {SO4}(aq)."),
         side_by_side([img(png(sigma_figure(battery, 6.6, 14, 160)), 7.6 * cm),
                       P("Figure 6. Conductivité du mélange en fonction du volume versé.", "cap")],
-                     [donnees([f"M({H2SO4}) = 98,1 {GMOL} ; ρ<sub>eau</sub> = 1,00 g·mL<super>−1</super>.",
-                               f"Conductivités molaires ioniques λ, en {LAM_UNIT} : {H3O} 35,0 ; {HO} 19,9 ; "
-                               f"{SO4} 16,0 ; {NA} 5,0.",
+                     [donnees([f"M({H2SO4}) = 98,1 {GMOL}.",
+                               "ρ<sub>eau</sub> = 1,00 g·mL<super>−1</super>.",
+                               f"Conductivités molaires ioniques λ, en {LAM_UNIT} :<br/>{H3O} 35,0 ; {HO} 19,9 ;"
+                               f"<br/>{SO4} 16,0 ; {NA} 5,0.",
                                "Incertitudes-types : u(V<sub>E</sub>) = 0,1 mL ; u(c<sub>B</sub>) = "
                                f"0,001 {MOLL} ; u(V<sub>1</sub>) = 0,02 mL. On néglige l'incertitude due à la "
                                "dilution.",
@@ -819,8 +820,8 @@ def content():
         figure(sigma_figure(battery, 6.6, 14, 160, solution=True), 6.6 * cm,
                "Détermination graphique du volume équivalent."),
         Q(5, "Les deux droites se coupent en V<sub>E</sub> = 6,6 mL. Donc n(H<sub>2</sub>SO<sub>4</sub>) = "
-             "0,100 × 6,6 × 10<super>−3</super> / 2 = 3,3 × 10<super>−4</super> mol dans 10,0 mL de "
-             f"S<sub>1</sub> : c<sub>1</sub> = 3,30 × 10<super>−2</super> {MOLL}, et c<sub>0</sub> = 100 × "
+             "0,100 × 6,6 × 10<super>−3</super> / 2 = 3,3 × 10<super>−4</super> mol dans les 10,0 mL de "
+             f"S<sub>1</sub> prélevés. Donc c<sub>1</sub> = 3,30 × 10<super>−2</super> {MOLL}, et c<sub>0</sub> = 100 × "
              f"c<sub>1</sub> = 3,30 {MOLL}."),
         Q(6, "Un litre d'électrolyte a une masse de 1190 g et contient 3,30 × 98,1 = 324 g d'acide sulfurique : le "
              "pourcentage massique vaut 324 / 1190 = 0,272, soit 27,2 %. D'après le tableau, la batterie est "

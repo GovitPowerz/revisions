@@ -159,7 +159,7 @@
         "Pour que la vitesse de la particule reste constante d'un condensateur à l'autre",
         "Pour éviter que les armatures ne se déchargent au passage de la particule"
       ],
-      "explication": "Deux condensateurs voisins partagent une armature : sans inversion, le champ du deuxième serait de sens opposé à celui du premier et freinerait la particule. En inversant les charges au bon moment, la particule gagne la même énergie q·U à chaque traversée : après n condensateurs, elle a gagné n·q·U. On obtient ainsi de très grandes énergies avec des tensions modestes."
+      "explication": "Deux condensateurs voisins partagent une armature : sans inversion, le champ du deuxième serait de sens opposé à celui du premier et freinerait la particule. En inversant les charges au bon moment, la particule gagne la même énergie |q|·U à chaque traversée : après n condensateurs, elle a gagné n·|q|·U. On obtient ainsi de très grandes énergies avec des tensions modestes."
     },
     {
       "categorie": "Champ électrique",
