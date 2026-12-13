@@ -33,6 +33,12 @@
           "niveau": "Terminale spécialité",
           "description": "Un test de dépistage, le jeu de la fête foraine, la sandwicherie, un contrôle de qualité et la surréservation.",
           "fichier": "exercices/maths/probabilites-loi-binomiale-serie-1.pdf"
+        },
+        {
+          "titre": "Limites, continuité et dérivation : série 1",
+          "niveau": "Terminale spécialité",
+          "description": "Trois exercices d'environ 30 minutes : une fonction rationnelle et ses asymptotes, une fonction auxiliaire avec l'exponentielle, le profil d'un toboggan.",
+          "fichier": "exercices/maths/limites-continuite-derivation-serie-1.pdf"
         }
       ]
     },
