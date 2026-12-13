@@ -349,7 +349,7 @@ def content():
         P("Partie A. Étude d'une fonction auxiliaire", "part"),
         P("On considère la fonction g définie sur ℝ par g(x) = e<super>x</super> − x + 1."),
         Q(1, "Déterminer la limite de g en −∞."),
-        Q(2, "Vérifier que, pour tout x &gt; 0 :"),
+        Q(2, f"Vérifier que, pour tout {nb('x &gt; 0')} :"),
         F(r"g(x) = x\left(\dfrac{e^x}{x} - 1 + \dfrac{1}{x}\right)"),
         QC("En déduire la limite de g en +∞."),
         Q(3, "Calculer g′(x) et dresser le tableau de variations de g."),
@@ -390,30 +390,32 @@ def content():
         P("Un fabricant de jeux de plein air dessine le profil d'un toboggan. Dans un repère orthonormé d'unité "
           "1 m, le sol est l'axe des abscisses et le profil est la courbe de la fonction f définie sur "
           f"{nb('[0 ; +∞[')} par :"),
-        bullet("f(x) = 3 − x<super>2</super> si 0 ≤ x ≤ 1 ;"),
-        bullet("f(x) = a e<super>1−x</super> si x &gt; 1, où a est un nombre réel."),
+        bullet(f"f(x) = 3 − x<super>2</super> si {nb('0 ≤ x ≤ 1')} ;"),
+        bullet(f"f(x) = a e<super>1−x</super> si {nb('x &gt; 1')}, où a est un nombre réel."),
         Spacer(1, 6),
-        figure(fig_slide(), 11.5 * cm, "Figure 1. Allure du profil souhaité : les deux arcs se rejoignent au "
+        figure(fig_slide(), 10.5 * cm,"Figure 1. Allure du profil souhaité : les deux arcs se rejoignent au "
                                        "point A d'abscisse 1."),
         Q(4, "Calculer f(1), puis déterminer les limites de f en 1 à gauche et à droite. Pour quelle valeur de a "
              "la fonction f est-elle continue en 1 ?"),
-        P("Dans toute la suite, a = 2. Pour h ≥ −1 et h ≠ 0, on note τ(h) le taux d'accroissement de f entre 1 "
-          "et 1 + h :"),
+        P(f"Dans toute la suite, a = 2. Pour {nb('h ≥ −1')} et {nb('h ≠ 0')}, on note τ(h) le taux "
+          "d'accroissement de f entre 1 et 1 + h :"),
         F(r"\tau(h) = \dfrac{f(1 + h) - f(1)}{h}"),
-        Q(5, "a. Montrer que, pour −1 ≤ h &lt; 0, τ(h) = −2 − h. En déduire la limite de τ(h) quand h tend vers 0 "
-             "par valeurs négatives."),
-        QC("b. Exprimer τ(h) pour h &gt; 0. À l'aide de la partie A, en déduire la limite de τ(h) quand h tend "
-           "vers 0 par valeurs positives."),
+        Q(5, f"a. Montrer que, pour {nb('−1 ≤ h &lt; 0')}, τ(h) = −2 − h. En déduire la limite de τ(h) quand h "
+             "tend vers 0 par valeurs négatives."),
+        QC(f"b. Exprimer τ(h) pour {nb('h &gt; 0')}. À l'aide de la partie A, en déduire la limite de τ(h) quand h "
+           "tend vers 0 par valeurs positives."),
         QC("c. La fonction f est-elle dérivable en 1 ? Qu'est-ce que cela signifie pour le toboggan ?"),
         Q(6, f"Étudier le sens de variation de f sur {nb('[0 ; +∞[')} et déterminer sa limite en +∞. Interpréter "
              "cette limite pour le toboggan."),
-        Q(7, "Montrer que, pour tout x ≥ 0, −2 ≤ f′(x) ≤ 0. En quel point le toboggan est-il le plus raide ?"),
-        Q(8, "Le toboggan s'arrête au point où sa hauteur vaut 0,10 m. Montrer que l'équation " + nb("f(x) = 0,1") + " admet une "
-             f"unique solution α sur {nb('[1 ; +∞[')} et donner un encadrement de α d'amplitude "
+        Q(7, f"Montrer que, pour tout {nb('x ≥ 0')}, {nb('−2 ≤ f′(x) ≤ 0')}. En quel point le toboggan est-il le "
+             "plus raide ?"),
+        Q(8, "Le toboggan s'arrête au point où sa hauteur vaut 0,1 m. Montrer que l'équation " + nb("f(x) = 0,1")
+             + f" admet une unique solution α sur {nb('[1 ; +∞[')} et donner un encadrement de α d'amplitude "
              "10<super>−2</super>."),
         Q(9, "Un autre projet garde le même arc de parabole mais remplace le second arc : on note g la fonction "
-             "définie par g(x) = 3 − x<super>2</super> si 0 ≤ x ≤ 1 et g(x) = 2 / x<super>2</super> si x &gt; 1. "
-             "Montrer que g est continue en 1 mais n'est pas dérivable en 1. Quel défaut présente ce toboggan ?"),
+             f"définie sur {nb('[0 ; +∞[')} par g(x) = 3 − x<super>2</super> si {nb('0 ≤ x ≤ 1')} et "
+             f"{nb('g(x) = 2 / x<super>2</super>')} si {nb('x &gt; 1')}. Montrer que g est continue en 1 mais "
+             "n'est pas dérivable en 1. Quel défaut présente ce toboggan ?"),
     ])
 
     # ---------------------------------------------------------------- corrections
@@ -468,7 +470,7 @@ def content():
            f"{nb('f(x) − 1 &gt; 0')} : C est au-dessus de Δ. Sur {nb(']−2 ; 2[')} et sur {nb(']2,5 ; +∞[')}, "
            f"{nb('f(x) − 1 &lt; 0')} : C est en dessous de Δ. C coupe Δ au point de coordonnées "
            f"{nb('(2,5 ; 1)')} : une courbe peut couper son asymptote."),
-        figure(fig_rational(), 12 * cm, "Courbe C, ses trois asymptotes et les points d'abscisses 1, 2,5 et 4."),
+        figure(fig_rational(), 12 * cm, "Courbe C, ses trois asymptotes et les points d'abscisses 1, 4 et 2,5."),
         Q(7, f"a. Sur {nb(']−∞ ; −2[')}, f est continue et strictement croissante, et prend toutes les valeurs de "
              f"{nb(']1 ; +∞[')} : l'équation {nb('f(x) = 2')} y a une solution, et une seule. Sur "
              f"{nb(']2 ; 4]')}, f est continue et strictement décroissante, et prend toutes les valeurs de "
@@ -498,7 +500,7 @@ def content():
                                                  "dérivée, tangentes, théorème des valeurs intermédiaires") + [
         Q(1, "Quand x tend vers −∞, e<super>x</super> tend vers 0 et −x + 1 tend vers +∞. Par somme, g(x) tend "
              "vers +∞ en −∞. Il n'y a pas de forme indéterminée ici."),
-        Q(2, "Pour x &gt; 0, en développant : x × e<super>x</super>/x − x × 1 + x × 1/x = "
+        Q(2, f"Pour {nb('x &gt; 0')}, en développant : x × e<super>x</super>/x − x × 1 + x × 1/x = "
              f"{nb('e<super>x</super> − x + 1 = g(x).')}"),
         QC("En +∞, 1/x tend vers 0 et, par croissances comparées :"),
         F(r"\lim_{x \to +\infty} \dfrac{e^x}{x} = +\infty"),
@@ -510,7 +512,7 @@ def content():
              f"{nb('x ≥ 0')}. De plus g(0) = 1 − 0 + 1 = 2. D'où le tableau :"),
         vartable("g(x)", [INF_M, "0", INF_P], [(INF_P, "t"), ("2", "b"), (INF_P, "t")], signs=["-", "+"],
                  dname="g′(x)", zeros=(1,), step=2.6),
-        Q(4, "D'après le tableau, g admet un minimum en 0, égal à 2. Pour tout réel x, g(x) ≥ 2, donc "
+        Q(4, f"D'après le tableau, g admet un minimum en 0, égal à 2. Pour tout réel x, {nb('g(x) ≥ 2')}, donc "
              f"{nb('g(x) &gt; 0.')}"),
         Q(5, "a. Quand x tend vers −∞, −x tend vers +∞, donc par composition e<super>−x</super> tend vers +∞. "
              "Comme x tend vers −∞, par produit x e<super>−x</super> tend vers −∞. Enfin x + 1 tend vers −∞. "
@@ -529,7 +531,7 @@ def content():
            f"{nb('f′(x) &gt; 0')} : f est strictement croissante sur ℝ. L'erreur classique est d'oublier le "
            "signe − en dérivant e<super>−x</super>."),
         Q(7, f"{nb('f(x) − (x + 1) = x e<super>−x</super>')}, qui a le signe de x puisque "
-             f"{nb('e<super>−x</super> &gt; 0')}. Sur {nb(']−∞ ; 0[')}, C est en dessous de d ; sur ]0 ; +∞[, "
+             f"{nb('e<super>−x</super> &gt; 0')}. Sur {nb(']−∞ ; 0[')}, C est en dessous de d ; sur {nb(']0 ; +∞[')}, "
              f"C est au-dessus de d ; C et d se coupent au point {nb('A(0 ; 1)')}."),
         QC("D'après la question 5b, f(x) − (x + 1) = x e<super>−x</super> tend vers 0 en +∞ : l'écart vertical "
            "entre C et d tend vers 0. En +∞, la courbe C se rapproche de la droite d autant que l'on veut, en "
@@ -577,7 +579,7 @@ def content():
         QC("f est continue en 1 si et seulement si ces deux limites sont égales à f(1), c'est-à-dire si "
            f"{nb('a = 2')}."),
         Q(5, f"a. Pour {nb('−1 ≤ h &lt; 0')}, 1 + h appartient à {nb('[0 ; 1[')}, donc "
-             f"f(1 + h) = 3 − (1 + h)<super>2</super> = {nb('2 − 2h − h<super>2</super>')}. Alors "
+             f"{nb('f(1 + h) = 3 − (1 + h)<super>2</super> = 2 − 2h − h<super>2</super>')}. Alors "
              f"τ(h) = (2 − 2h − h<super>2</super> − 2) / h = {nb('−2 − h')}, qui tend vers −2 quand h tend "
              "vers 0 par valeurs négatives."),
         QC(f"b. Pour {nb('h &gt; 0')}, {nb('1 + h &gt; 1')}, donc f(1 + h) = 2e<super>1−(1+h)</super> = "
@@ -608,8 +610,8 @@ def content():
              f"{nb('[1 ; +∞[')}."),
         QC(f"À la calculatrice : {nb('f(3,99) ≈ 0,1006 &gt; 0,1')} et {nb('f(4,00) ≈ 0,0996 &lt; 0,1')}, donc "
            f"{nb('3,99 &lt; α &lt; 4,00')}. Le toboggan occupe environ 4 m au sol."),
-        Q(9, "g(1) = 2. À gauche de 1, g(x) = 3 − x<super>2</super> tend vers 2 quand x tend vers 1 ; à droite, "
-             f"g(x) = 2 / x<super>2</super> tend vers {nb('2 / 1<super>2</super> = 2')}. Les deux limites sont "
+        Q(9, "g(1) = 2. À gauche de 1, g(x) = 3 − x<super>2</super> tend vers 2 ; à droite, "
+             f"{nb('g(x) = 2 / x<super>2</super>')} tend vers {nb('2 / 1<super>2</super> = 2')}. Les deux limites sont "
              "égales à g(1) : g est continue en 1."),
         QC(f"À gauche de 1, g = f : le taux d'accroissement tend vers −2. À droite, pour {nb('h &gt; 0')} :"),
         F(r"\dfrac{g(1 + h) - g(1)}{h} = \dfrac{1}{h}\left(\dfrac{2}{(1 + h)^2} - 2\right) "
